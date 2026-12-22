@@ -57,7 +57,7 @@
 \\{ \textit {Master of Science in Robotics}}  \hfill {Pittsburgh, PA}
 \begin{itemize}
     \vspace{-0.2cm}\item Advisor: Prof. Deva K. Ramanan
-    \vspace{-0.2cm}\item GPA: 4.20/4.00
+    \vspace{-0.2cm}\item GPA: 4.20/4.30
     \vspace{-0.2cm}\item \textbf{Relevant Coursework: } Mobile Robotics, Robot Learning
 \end{itemize}
 
@@ -82,7 +82,7 @@ Programming: & Python, C/C++, Java, Shell, MySQL, JavaScript, HTML, CSS, LaTeX, 
 
 
 \begin{rSection}{PUBLICATIONS}
-\textbf{Z. Guo}, Y. Litman, Y. He, J. Miller, C. Chen, D. Ramanan, “LightCrafter: PBR-Conditioned Video Diffusion Refinement for Controllable and Consistent Relighting,” submitted to \textit{Conference on Neural Information Processing Systems (NeurIPS)}, 2026, arXiv: 2607.08016.
+\textbf{Z. Guo}, Y. Litman, Y. He, J. Miller, C. Chen, D. Ramanan, “LightCrafter: PBR-Conditioned Video Diffusion Refinement for Controllable and Consistent Relighting,” in \textit{International Conference on Learning Representations (ICLR)}, 2027, arXiv: 2607.08016.
 
 \textbf{Z. Guo}, J. Zhang, “FastTalker: Jointly Generating Speech and Conversational Gestures from Text,” in \textit{European Conference on Computer Vision Workshop (ECCVW)}, 2024, arXiv: 2409.16404.
 
@@ -99,11 +99,11 @@ D. Huo, \textbf{Z. Guo}, X. Zuo, Z. Shi, J. Lu, P. Dai, S. Xu, L. Cheng, Y.-H. Y
 {\bf Center for Autonomous Vehicle Research, Carnegie Mellon University} \hfill {\em Sept. 2025 - Present} 
 \\{\textit{Graduate Student Researcher. Supervisor: Prof. Deva K. Ramanan} \hfill {Pittsburgh, PA}}
 \begin{itemize}
-    \vspace{-0.2cm}\item Proposed LightCrafter, a hybrid video relighting pipeline that reformulates the task as translation of a physically-based rendering (PBR) proxy, baking the target illumination into the proxy for finer lighting control and long-form temporal consistency.
-    \vspace{-0.2cm}\item Post-trained CogVideoX on synthetic video pairs and real-world unpaired videos to recover hard-to-model effects such as global illumination that PBR renders alone fail to reproduce.
-    \vspace{-0.2cm}\item Outperformed prior state-of-the-art methods on real-world relighting benchmarks and contributed a synthetic benchmark, evaluation metrics, and dataset for further analysis.
-    \vspace{-0.2cm}\item Developing a video-conditioned model that predicts G1 humanoid reference trajectories directly from monocular human demonstrations.
-    \vspace{-0.2cm}\item Evaluating predicted trajectories through closed-loop simulation with SONIC, comparing motion-tracking performance against a two-stage GVHMR-to-GMR baseline.
+    \vspace{-0.2cm}\setlength{\itemsep}{-0.2cm}
+    \item Proposed LightCrafter, a hybrid video relighting pipeline that reformulates the task as translation of a physically-based rendering (PBR) proxy, baking the target illumination into the proxy for finer lighting control and long-form temporal consistency.
+    \item Post-trained CogVideoX on synthetic video pairs and real-world unpaired videos to recover hard-to-model effects such as global illumination that PBR renders alone fail to reproduce.
+    \item Outperformed prior state-of-the-art methods on real-world relighting benchmarks and contributed a synthetic benchmark, evaluation metrics, and dataset for further analysis.
+    \item Developing a video-conditioned model that predicts G1 humanoid reference trajectories directly from monocular human demonstrations.
 \end{itemize}
 
 {\bf Machine Learning and Computational Healthcare Lab, Vector Institute} \hfill {\em Sept. 2024 - Jan. 2025} 
@@ -124,6 +124,7 @@ D. Huo, \textbf{Z. Guo}, X. Zuo, Z. Shi, J. Lu, P. Dai, S. Xu, L. Cheng, Y.-H. Y
 
 
 
+\newpage
 {\bf Noah's Ark Lab} \hfill {\em May 2023 - May 2024} 
 \\{\textit{Computer Vision Research Intern. Supervisor: Dr. Juwei Lu} \hfill {Toronto, ON}}
 \begin{itemize}
@@ -153,12 +154,12 @@ D. Huo, \textbf{Z. Guo}, X. Zuo, Z. Shi, J. Lu, P. Dai, S. Xu, L. Cheng, Y.-H. Y
 
 \begin{rSection}{Projects}
 
-{\bf Object Editing with 3D Scene Representation and Rendering} \hfill {\em Jan. 2024 - Apr. 2024} 
+\href{https://drive.google.com/file/d/16UTuG3VfEPBIh_Bw5JEhRnklSdXtcx1A/view?usp=sharing}{\bf Learning 3D Human–Object Motion for Humanoid Retargeting with Video Diffusion Priors [Poster]} \hfill {\em Fall 2026} 
 \begin{itemize}
-    \vspace{-0.2cm}\item Adopted the Segment Anything (SAM) on a single reference view for editing region segmentation, propagated the segmentation mask to remaining views via depth warping, and performed 3D semantic mask reconstruction to accurately localize edited regions within the 3D scene.
-    \vspace{-0.2cm}\item Proposed utilizing 2D editing techniques and attention-guided control to achieve smooth and view-consistent 3D editing. The edited images are then utilized to fine-tune the 3D scene, represented by the neural radiance field (NeRF) or 3DGS.
-    % \vspace{-0.2cm}\item Projected 3D points from frustum coordinate to image coordinate
-
+    \vspace{-0.2cm}\setlength{\itemsep}{-0.2cm}
+    \item Led the development of a video diffusion model (Wan2.2 DiT with LoRA) that jointly predicts Unitree G1 whole-body motion and the 6-DoF trajectory of the manipulated object from a monocular human demonstration.
+    \item Trained a single model on 2,958 human–object interaction takes across 9 objects, each rendered from 8 cameras, reaching 52.7 mm object center error on seen objects and 63.0 mm on unseen objects.
+    \item Achieved 3.1$\times$ lower G1 error and 6.8$\times$ lower object error than a reconstruct-then-retarget baseline (CARI4D to OmniRetarget) on rendered chair-interaction clips.
 \end{itemize}
 
 \href{https://github.com/jenci2114/csc413-project}{\bf “An Image is Worth One Sentence”: Fast Textual Inversion with Supreme Initialization} \hfill {\em Jan. 2023 - Apr. 2023} 

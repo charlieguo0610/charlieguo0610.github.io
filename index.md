@@ -20,7 +20,9 @@ Outside of academia, I am passionate about golf and tennis. During the winter mo
 - **Applications in GenAI:** Controllable Visual Generation with Diffusion Models -->
 
 ## News
-- **[Jul. 2026]** <a href="https://arxiv.org/abs/2607.08016" target="_blank">LightCrafter</a> is on arXiv and was submitted to NeurIPS 2026!
+- **[Dec. 2026]** <a href="https://arxiv.org/abs/2607.08016" target="_blank">LightCrafter</a> was accepted to ICLR 2027!
+- **[Dec. 2026]** Stay tuned for our humanoid project, *Learning 3D Human–Object Motion for Humanoid Retargeting with Video Diffusion Priors*! Here is an early <a href="https://drive.google.com/file/d/16UTuG3VfEPBIh_Bw5JEhRnklSdXtcx1A/view?usp=sharing" target="_blank">poster</a>.
+- **[Jul. 2026]** <a href="https://arxiv.org/abs/2607.08016" target="_blank">LightCrafter</a> is on arXiv!
 - **[May. 2026]** I started working on humanoid retargeting.
 - **[Sept. 2025]** I joined the Center for Autonomous Vehicle Research at CMU, working with Prof. <a href="https://www.cs.cmu.edu/~deva/" target="_blank">Deva Ramanan</a>.
 - **[Aug. 2025]** I started my Master of Science in Robotics (MSR) at Carnegie Mellon University.
